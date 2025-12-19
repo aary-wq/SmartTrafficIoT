@@ -1,2 +1,2 @@
-from ultralytics import Yolo
+from ultralytics import YOLO
 print("Hello World")
